@@ -1,4 +1,4 @@
-This is the Vircadia wiki! It's a collection of content and information regarding the Vircadia metaverse engine. 
+This is the Vircadia wiki! It's a collection of content and information regarding the Vircadia metaverse platform and its usage.
 
 Information published here may move between the main documentation and the wiki to help avoid overlap.
 
